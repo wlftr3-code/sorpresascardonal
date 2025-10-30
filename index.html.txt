@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Home | My Online Market</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+<h1>My Online Market</h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="products.html">Products</a>
+<a href="cart.html">Cart</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+
+<section class="hero">
+<h2>Welcome to Your Favorite Market!</h2>
+<p>Fresh deals, great quality, and fast delivery.</p>
+<a href="products.html" class="btn">Shop Now</a>
+</section>
+
+
+<section class="featured">
+<h2>Featured Products</h2>
+<div class="products">
+<div class="product">
+<img src="images/apple.jpg" alt="Apples">
+<h3>Fresh Apples</h3>
+<p>$3.99 / kg</p>
+</div>
+<div class="product">
+<img src="images/bread.jpg" alt="Bread">
+<h3>Homemade Bread</h3>
+<p>$2.50</p>
+</div>
+<div class="product">
+<img src="images/milk.jpg" alt="Milk">
+<h3>Organic Milk</h3>
+<p>$1.99 / L</p>
+</div>
+</div>
+</section>
+
+
+<footer>
+<p>&copy; 2025 My Online Market | All rights reserved.</p>
+</footer>
+</body>
+</html>
+```
+
+
+---

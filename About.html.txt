@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>About | My Online Market</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+<h1>About Us</h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="products.html">Products</a>
+<a href="cart.html">Cart</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+
+<section>
+<h2>Who We Are</h2>
+<p>We are a small local market bringing fresh, organic, and sustainable products directly to your home.</p>
+</section>
+
+
+<footer>
+<p>&copy; 2025 My Online Market</p>
+</footer>
+</body>
+</html>
+```
+
+
+---

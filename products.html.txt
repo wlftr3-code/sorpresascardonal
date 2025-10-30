@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Products | My Online Market</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+<h1>Products</h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="products.html">Products</a>
+<a href="cart.html">Cart</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+
+<section class="products">
+<div class="product">
+<img src="images/apple.jpg" alt="Apples">
+<h3>Fresh Apples</h3>
+<p>$3.99 / kg</p>
+<button onclick="addToCart('Fresh Apples', 3.99)">Add to Cart</button>
+</div>
+<div class="product">
+<img src="images/bread.jpg" alt="Bread">
+<h3>Homemade Bread</h3>
+<p>$2.50</p>
+<button onclick="addToCart('Homemade Bread', 2.50)">Add to Cart</button>
+</div>
+<div class="product">
+<img src="images/milk.jpg" alt="Milk">
+<h3>Organic Milk</h3>
+<p>$1.99 / L</p>
+<button onclick="addToCart('Organic Milk', 1.99)">Add to Cart</button>
+</div>
+</section>
+
+
+<footer>
+<p>&copy; 2025 My Online Market</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
+```
+
+
+---

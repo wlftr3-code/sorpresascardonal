@@ -1,0 +1,41 @@
+function addToCart(name, price) {
+let cart = JSON.parse(localStorage.getItem('cart')) || [];
+const item = cart.find(i => i.name === name);
+if (item) {
+item.qty++;
+} else {
+cart.push({ name, price, qty: 1 });
+}
+localStorage.setItem('cart', JSON.stringify(cart));
+alert(`${name} added to cart!`);
+}
+
+
+if (document.getElementById('cart-container')) {
+const cartContainer = document.getElementById('cart-container');
+const cart = JSON.parse(localStorage.getItem('cart')) || [];
+let total = 0;
+if (cart.length === 0) {
+cartContainer.innerHTML = '<p>Your cart is empty.</p>';
+} else {
+cart.forEach(item => {
+total += item.price * item.qty;
+const div = document.createElement('div');
+div.classList.add('cart-item');
+div.innerHTML = `${item.name} - $${item.price} x ${item.qty}`;
+cartContainer.appendChild(div);
+});
+const totalDiv = document.createElement('div');
+totalDiv.innerHTML = `<h3>Total: $${total.toFixed(2)}</h3>`;
+cartContainer.appendChild(totalDiv);
+}
+document.getElementById('checkout').addEventListener('click', () => {
+alert('Checkout successful!');
+localStorage.removeItem('cart');
+window.location.href = 'index.html';
+});
+}
+```
+
+
+---
